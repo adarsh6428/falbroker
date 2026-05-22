@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del \"f:\\\\NVest\\\\Github\\\\Fallbroker\\\\src\\\\styles\\\\common.css\")",
+      "Bash(npx tsc:*)",
+      "Bash(npx eslint:*)",
+      "WebFetch(domain:www.figma.com)",
+      "Bash(del \"f:\\\\NVest\\\\Github\\\\Fallbroker\\\\src\\\\modules\\\\QuotationPage\\\\hooks\\\\useCountdownTimer.ts\")",
+      "Bash(del \"f:\\\\NVest\\\\Github\\\\Fallbroker\\\\src\\\\modules\\\\QuotationPage\\\\context\\\\QuotationFormContext.tsx\")",
+      "Bash(del \"f:\\\\NVest\\\\Github\\\\Fallbroker\\\\src\\\\modules\\\\CompareQuoteDetails\\\\mockData.ts\")",
+      "Bash(del \"C:\\\\Users\\\\Nvest\\\\Desktop\\\\fal-react\\\\src\\\\components\\\\common\\\\Tooltip\\\\tooltip.css\")"
+    ]
+  }
+}

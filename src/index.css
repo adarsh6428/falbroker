@@ -1,0 +1,262 @@
+@import './styles/fonts.css';
+@import 'tailwindcss';
+
+@theme {
+    /* ========= PRIMARY ========= */
+    --color-primary-50: #eff6ff;
+    --color-primary-100: #dbeafe;
+    --color-primary-200: #bfdbfe;
+    --color-primary-300: #93c5fd;
+    --color-primary-400: #60a5fa;
+    --color-primary-500: #0067e8;
+    --color-primary-600: #2563eb;
+    --color-primary-700: #0050b5;
+    --color-primary-800: #1e40af;
+    --color-primary-900: #1e3a8a;
+    --color-primary-950: #172554;
+    --color-primary: var(--color-primary-500);
+    --color-primary-foreground: #ffffff;
+
+    /* ========= SECONDARY ========= */
+    --color-secondary-50: #eef4ff;
+    --color-secondary-100: #e0e7ff;
+    --color-secondary-200: #c7d2fe;
+    --color-secondary-300: #a5b4fc;
+    --color-secondary-400: #818cf8;
+    --color-secondary-500: #3538cd;
+    --color-secondary-600: #2d30b5;
+    --color-secondary-700: #4338ca;
+    --color-secondary-800: #3730a3;
+    --color-secondary-900: #2d3282;
+    --color-secondary-950: #1e1b4b;
+    --color-secondary: var(--color-secondary-500);
+    --color-secondary-foreground: #ffffff;
+
+    /* ========= BLUE ========= */
+    --color-blue-50: #e7f7ff;
+    --color-blue-100: #d1efff;
+    --color-blue-200: #8fdcfd;
+    --color-blue-300: #6bd2fc;
+    --color-blue-400: #2dbaf8;
+    --color-blue-500: #097eb2;
+    --color-blue-600: #026aa2;
+    --color-blue-700: #035582;
+    --color-blue-800: #05486c;
+    --color-blue-900: #083754;
+    --color-blue-950: #052339;
+    --color-blue-1000: #2d31a6;
+    --color-blue: var(--color-blue-500);
+
+    /* ========= GRADIENT ========= */
+    --color-gradient-brand-light: #0cb2fb;
+    --color-gradient-brand-dark: #0071ff;
+
+    /* ========= GRAY ========= */
+    --color-gray-25: #fdfdfd;
+    --color-gray-50: #fafafa;
+    --color-gray-100: #f5f5f5;
+    --color-gray-200: #e4e4e7;
+    --color-gray-300: #d4d4d8;
+    --color-gray-400: #a1a1aa;
+    --color-gray-500: #71717a;
+    --color-gray-600: #535862;
+    --color-gray-700: #414651;
+    --color-gray-800: #252b37;
+    --color-gray-900: #18181b;
+    --color-gray-950: #09090b;
+    --color-footer-heading: #181d27;
+    --color-footer-text: #717680;
+
+    /* ========= DISABLED CSS========= */
+    --color-disabled-bg: #e5e7eb;
+    --color-disabled-text: #9ca3af;
+    --color-disabled-border: #e5e7eb;
+    /* ========= SEMANTIC ========= */
+    --color-success: #00952a;
+    --color-success-700: #067647;
+    --color-success-foreground: #ffffff;
+
+    --color-danger: #ef4444;
+    --color-danger-foreground: #ffffff;
+
+    --color-warning-50: #fffaeb;
+    --color-warning-200: #fedf89;
+    --color-warning-700: #b54708;
+    --color-warning: #f59e0b;
+    --color-warning-foreground: #ffffff;
+
+    /* ========= BRAND ========= */
+    --color-brand-25: #f4f9ff;
+    --color-brand-50: #e6f1ff;
+    --color-brand-300: #54a0ff;
+    --color-brand-500: #0071ff;
+    --color-brand-600: #0067e8;
+    --color-brand-900: #002f6b;
+    --color-brand-950: #041934;
+    --color-brand-body: #f5faff;
+
+    --color-muted: #f3f4f6;
+    --color-muted-foreground: #6b7280;
+
+    --color-ring: #3b82f6;
+
+    /* ========= FONTS ========= */
+    --font-sans: 'Poppins', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* ========= FONT SIZE ========= */
+    --text-xs: 0.75rem;
+    --text-xs--line-height: 1rem;
+
+    --text-sm: 0.875rem;
+    --text-sm--line-height: 1.25rem;
+
+    --text-base: 1rem;
+    --text-base--line-height: 1.5rem;
+
+    --text-lg: 1.125rem;
+    --text-lg--line-height: 1.75rem;
+
+    --text-xl: 1.25rem;
+    --text-xl--line-height: 1.75rem;
+
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: 2rem;
+
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: 2.25rem;
+
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: 2.5rem;
+
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+
+    /* ========= RADII ========= */
+    --radius-none: 0;
+    --radius-sm: 4px;
+    --radius: 8px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-2xl: 24px;
+    --radius-3xl: 32px;
+    --radius-full: 9999px;
+
+    --spacing-sm: 0.5rem;
+    --spacing-md: 0.75rem;
+    --spacing-lg: 1rem;
+    --spacing-xl: 1.25rem;
+
+    /* ========= SHADOWS ========= */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.12);
+    --shadow-custom-herosection1: '0px 3px 3px -1.5px rgba(10, 13, 18, 0.04)';
+    --shadow-custom-herosection2: '0px 8px 8px -4px rgba(10, 13, 18, 0.03)';
+    --shadow-custom-herosection3: '0px 20px 24px -4px rgba(10, 13, 18, 0.08)';
+
+    /* ========= CONTAINER WIDTHS ========= */
+    --container-lg: 1120px;
+    --container-2xl: 1320px;
+}
+
+/* ----------------------------------------
+   Container utility
+---------------------------------------- */
+@utility container {
+    margin-inline: auto;
+    padding-inline: 2rem;
+    max-width: var(--container-2xl);
+
+    @media (width < 1320px) {
+        max-width: var(--container-lg);
+    }
+}
+
+@layer utilities {
+    /* Marquee animation for partner logos - LTR (left to right) */
+    .animate-marquee-ltr {
+        animation: marquee-ltr 20s linear infinite;
+    }
+
+    @keyframes marquee-ltr {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+
+    /* Marquee animation for partner logos - RTL (right to left) */
+    .animate-marquee-rtl {
+        animation: marquee-rtl 20s linear infinite;
+    }
+
+    @keyframes marquee-rtl {
+        0% {
+            transform: translateX(-50%);
+        }
+        100% {
+            transform: translateX(0);
+        }
+    }
+
+    .text-gradient-primary {
+        @apply bg-clip-text text-transparent;
+        background-image: linear-gradient(
+            102.497deg,
+            #0cb2fb 50%,
+            #0071ff 100%
+        );
+    }
+
+    .background-gradient-primary {
+        @apply bg-[linear-gradient(180deg,#E9F3FF_0%,#C2DEFF_145.86%)];
+    }
+
+    .grecaptcha-badge {
+        visibility: hidden;
+    }
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+#root {
+    max-width: 100vw;
+    overflow-x: clip;
+}
+
+@layer utilities {
+    .text-gradient-blue {
+        background: linear-gradient(
+            97.39deg,
+            var(--color-gradient-brand-light) 1.49%,
+            var(--color-gradient-brand-dark) 31.6%
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    @keyframes carousel {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+
+    .animate-carousel {
+        animation: carousel 20s linear infinite;
+    }
+}

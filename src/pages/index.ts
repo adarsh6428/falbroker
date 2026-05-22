@@ -1,0 +1,8 @@
+export { default as HomePage } from '../modules/HomePage/Component'
+export * from './AboutUs'
+export * from './ContactUs'
+export * from './FreqAskQuestion'
+export * from './PageBanner'
+export * from './PrivacyPolicy'
+export * from './SponserSlider'
+export * from './TermsAndConditions'

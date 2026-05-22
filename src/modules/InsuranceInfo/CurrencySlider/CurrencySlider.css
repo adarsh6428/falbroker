@@ -1,0 +1,64 @@
+/* ----------------------------------------
+   Currency Slider Styles
+---------------------------------------- */
+.currency-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 9999px;
+    background: linear-gradient(
+        to right,
+        var(--color-primary-500, #0067e8) var(--slider-progress, 0%),
+        #e5e7eb var(--slider-progress, 0%)
+    );
+    cursor: pointer;
+    outline: none;
+}
+
+html[dir='rtl'] .currency-slider {
+    direction: rtl;
+    background: linear-gradient(
+        to left,
+        var(--color-primary-500, #0067e8) var(--slider-progress, 0%),
+        #e5e7eb var(--slider-progress, 0%)
+    );
+}
+
+.currency-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid var(--color-primary-500, #0067e8);
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s ease;
+}
+
+.currency-slider::-webkit-slider-thumb:hover {
+    box-shadow: 0 2px 8px rgba(0, 103, 232, 0.3);
+}
+
+.currency-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid var(--color-primary-500, #0067e8);
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s ease;
+}
+
+.currency-slider::-moz-range-thumb:hover {
+    box-shadow: 0 2px 8px rgba(0, 103, 232, 0.3);
+}
+
+.currency-slider::-moz-range-track {
+    height: 6px;
+    border-radius: 9999px;
+    background: transparent;
+}

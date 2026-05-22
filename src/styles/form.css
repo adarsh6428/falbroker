@@ -1,0 +1,240 @@
+.form-label-required::after {
+  content: "*";
+  color: #ef4444;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+  background-color: var(--gray-50);
+  transition: all var(--transition-fast);
+  outline: none;
+}
+
+.form-input::placeholder,
+.form-select::placeholder,
+.form-textarea::placeholder {
+  color: var(--gray-400);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background-color: var(--white);
+}
+
+.form-input:disabled,
+.form-select:disabled,
+.form-textarea:disabled {
+  background-color: var(--gray-100);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-input.error,
+.form-select.error,
+.form-textarea.error {
+  border-color: #ef4444;
+}
+
+.form-input.error:focus,
+.form-select.error:focus,
+.form-textarea.error:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.form-error {
+  display: block;
+  font-size: var(--font-size-xs);
+  color: #ef4444;
+  margin-top: var(--spacing-xs);
+}
+
+.form-helper {
+  display: block;
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  margin-top: var(--spacing-xs);
+}
+
+.form-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Checkbox Styles */
+.form-checkbox.add-program-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 0;
+}
+
+.form-checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.form-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.form-checkbox {
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.form-checkbox:checked {
+  background-color: var(--primary-orange);
+  border-color: var(--primary-orange);
+}
+
+.form-checkbox:focus {
+  outline: 2px solid var(--primary-orange-light);
+  outline-offset: 2px;
+}
+
+.form-checkbox-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Radio Styles */
+.form-radio-group {
+  display: flex;
+  gap: var(--spacing-xl);
+}
+
+.form-radio-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.form-radio {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.form-radio:checked {
+  accent-color: var(--primary-orange);
+}
+
+.form-radio-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Form Section */
+.form-section {
+  margin-bottom: var(--spacing-3xl);
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: flex-end;
+  padding-top: var(--spacing-xl);
+  border-top: 1px solid var(--border-light);
+  margin-top: var(--spacing-3xl);
+}
+
+.form-button {
+  padding: var(--spacing-md) var(--spacing-xl);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: none;
+}
+
+.form-button-primary {
+  background-color: var(--primary-orange);
+  color: var(--white);
+}
+
+.form-button-primary:hover:not(:disabled) {
+  background-color: var(--primary-orange-hover);
+}
+
+.form-button-secondary {
+  background-color: var(--white);
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+}
+
+.form-button-secondary:hover:not(:disabled) {
+  background-color: var(--bg-hover);
+}
+
+.form-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.step-item::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: calc(5%);
+  right: calc(5%);
+  height: 2px;
+  background-color: var(--border-light);
+  z-index: -1;
+}
+
+.step-item.completed::after {
+  background-color: var(--primary-orange);
+}
+
+.step-item.active .step-number {
+  background-color: var(--primary-orange);
+  color: var(--white);
+}
+
+.step-item.completed .step-number {
+  background-color: var(--primary-orange);
+  color: var(--white);
+}
+
+.step-label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--text-secondary);
+  color: var(--text-primary);
+  position: relative;
+  top: var(--spacing-sm);
+  /* margin-left: var(--spacing-md); */
+  margin-bottom: var(--spacing-xl);
+}
+
+.step-item.active .step-label {
+  color: var(--text-primary);
+}
+
+.step-item.completed .step-label {
+  color: var(--text-primary);
+}
